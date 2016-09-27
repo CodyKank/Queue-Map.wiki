@@ -4,4 +4,4 @@ If you click on a core from one of the queue's pages, this will redirect you to 
 
 
 #### Node example
-![](http://www.crc.nd.edu/~ckankel/Node.png)
+![](http://www.crc.nd.edu/~ckankel/Node_v1.png)
