@@ -10,7 +10,7 @@ See the [installation page.](https://github.com/CodyKank/Queue-Map/wiki/Installa
 
 
 ####Long Queue Example
-![](http://www.crc.nd.edu/~ckankel/Long-Queue.png)
+![](http://www.crc.nd.edu/~ckankel/Long-Queue_v1.png)
 
 ####Debug Queue Example
-![](http://www.crc.nd.edu/~ckankel/Debug-Queue.png)
+![](http://www.crc.nd.edu/~ckankel/Debug-Queue_v1.png)
